@@ -1,0 +1,17 @@
+{
+  "id":"./",
+  "name":"진로단서 30",
+  "short_name":"진로단서30",
+  "description":"하루 하나씩 나에 대한 단서를 기록하는 진로 탐색 앱",
+  "lang":"ko",
+  "start_url":"./",
+  "scope":"./",
+  "display":"standalone",
+  "background_color":"#f7f8f5",
+  "theme_color":"#17324d",
+  "launch_handler":{"client_mode":"focus-existing"},
+  "icons":[
+    {"src":"./icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"./icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}
