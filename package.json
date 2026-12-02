@@ -1,7 +1,7 @@
 {
   "name":"career-clue-30",
   "private":true,
-  "version":"2.0.0",
-  "scripts":{"test":"node tests/safety.cjs","test:pwa":"node tests/pwa.cjs","icons":"node scripts/icons.cjs"},
+  "version":"2.0.1",
+  "scripts":{"test":"node tests/safety.cjs","test:report":"node tests/report.cjs","test:pwa":"node tests/pwa.cjs","icons":"node scripts/icons.cjs"},
   "devDependencies":{"@playwright/test":"1.64.1"}
 }

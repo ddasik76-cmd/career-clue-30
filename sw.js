@@ -1,6 +1,6 @@
 // No skipWaiting/clients.claim: an in-progress lesson keeps one coherent app version.
-const CACHE='career-clue30-shell-20261110-1';
-const FILES=['./','./index.html','./app-base.html','./storage.js','./safety.js','./safety.css','./pwa.js','./manifest.webmanifest','./privacy.html','./icons/icon-192.png','./icons/icon-512.png'];
+const CACHE='career-clue30-shell-20261202-report-1';
+const FILES=['./','./index.html','./app-base.html','./report.js','./report.css','./storage.js','./safety.js','./safety.css','./pwa.js','./manifest.webmanifest','./privacy.html','./icons/icon-192.png','./icons/icon-512.png'];
 self.addEventListener('install',event=>event.waitUntil((async()=>{
   const cache=await caches.open(CACHE);
   await cache.addAll(FILES.map(path=>new Request(new URL(path,self.registration.scope),{cache:'reload'})));
